@@ -1,0 +1,1 @@
+GitHub stars growth playbook — relocated to the gingiris-skills monorepo. Available via ClawHub / npx skills
