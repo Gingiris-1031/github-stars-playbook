@@ -13,4 +13,4 @@
 2. `clawhub install github-stars-playbook` — grabs only this playbook
 
 ---
-License: MIT-0 | Author: [Gingiris](https://clawhub.ai/user/gingiris) (@WeiYipei)
+License: MIT-0 | Author: [Gingiris](https://clawhub.ai/gingiris-1031) (@WeiYipei)
